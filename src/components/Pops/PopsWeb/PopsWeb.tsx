@@ -12,6 +12,7 @@ import {
   Star,
   Sticker,
   Tape,
+  PlusTag,
   WalletSticker,
   paperClass,
   toneClass,
@@ -176,6 +177,7 @@ export const PopsWeb = () => (
               <h3 className={styles.featureTitle}>{f.q}</h3>
               <p className={styles.featureText}>{f.a}</p>
             </div>
+            {f.plus && <PlusTag />}
             {f.wallet && <WalletSticker />}
           </li>
         ))}

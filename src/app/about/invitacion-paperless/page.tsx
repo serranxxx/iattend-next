@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         title: "Invitaciones Paperless para Bodas y Eventos | I attend",
         description:
             "La alternativa moderna a la invitación tradicional. Invitaciones digitales personalizadas para bodas y eventos especiales, con RSVP, itinerario y mucho más.",
-        url: "https://iattend.site/about/invitacion-paperless",
+        url: "https://www.iattend.mx/about/invitacion-paperless",
         siteName: "I attend",
         images: [
             {
@@ -57,13 +57,13 @@ export default function Page() {
             "name": "I attend"
         },
         "category": "Digital Invitations",
-        "url": "https://iattend.site/about/invitacion-paperless",
+        "url": "https://www.iattend.mx/about/invitacion-paperless",
         "image": "https://jblcqcxckefmydvtrxbi.supabase.co/storage/v1/object/public/land_page/meta.jpg",
         "offers": {
             "@type": "Offer",
             "priceCurrency": "MXN",
             "availability": "https://schema.org/InStock",
-            "url": "https://iattend.mx/precios"
+            "url": "https://www.iattend.mx/about/pricing"
         },
         "audience": {
             "@type": "Audience",

@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "I attend | Invitaciones Digitales y Gestión de Invitados",
     description:
       "Crea invitaciones digitales personalizadas, gestiona tu lista de invitados y confirma asistencias en tiempo real. La plataforma todo-en-uno para bodas y eventos especiales.",
-    url: "https://iattend.site/about",
+    url: "https://www.iattend.mx/about",
     siteName: "I attend",
     images: [
       {

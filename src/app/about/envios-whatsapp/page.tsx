@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         title: "Envíos Automáticos de Invitaciones por WhatsApp | I attend",
         description:
             "Envía invitaciones digitales por WhatsApp de forma automática con el API oficial de Meta. Sin bloqueos, con créditos incluidos y control total desde I attend.",
-        url: "https://iattend.site/about/envios-whatsapp",
+        url: "https://www.iattend.mx/about/envios-whatsapp",
         siteName: "I attend",
         images: [
             {
@@ -65,12 +65,12 @@ export default async function WhatsAppDeliveryPage() {
             "@type": "Brand",
             name: "I attend",
         },
-        url: "https://iattend.site/about/envios-whatsapp",
+        url: "https://www.iattend.mx/about/envios-whatsapp",
         offers: {
             "@type": "Offer",
             priceCurrency: "MXN",
             availability: "https://schema.org/InStock",
-            url: "https://iattend.mx/precios",
+            url: "https://www.iattend.mx/about/pricing",
         },
         audience: {
             "@type": "Audience",

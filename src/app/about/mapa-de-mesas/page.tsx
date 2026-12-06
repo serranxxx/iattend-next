@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         title: "Acomodo de Mesas para Boda | Seating Chart Digital | I attend",
         description:
             "Organiza el acomodo de mesas de tu boda con un mapa interactivo. Asigna invitados confirmados, mueve mesas con drag & drop y genera pases con mesa incluida.",
-        url: "https://iattend.site/about/mapa-de-mesas",
+        url: "https://www.iattend.mx/about/mapa-de-mesas",
         siteName: "I attend",
         images: [
             {
@@ -59,12 +59,12 @@ export default function TableOrganizationPage() {
             "@type": "Brand",
             name: "I attend",
         },
-        url: "https://iattend.site/about/mapa-de-mesas",
+        url: "https://www.iattend.mx/about/mapa-de-mesas",
         offers: {
             "@type": "Offer",
             priceCurrency: "MXN",
             availability: "https://schema.org/InStock",
-            url: "https://iattend.mx/precios",
+            url: "https://www.iattend.mx/about/pricing",
         },
         audience: {
             "@type": "Audience",

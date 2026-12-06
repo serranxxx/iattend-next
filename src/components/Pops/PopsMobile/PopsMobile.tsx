@@ -13,6 +13,7 @@ import {
   Star,
   Sticker,
   Tape,
+  PlusTag,
   WalletSticker,
   paperClass,
   toneClass,
@@ -139,6 +140,7 @@ export const PopsMobile = () => (
             <span className={cx(styles.featureN, f.pinkNumber && styles.featureNPink)}>{f.n}</span>
             <h3 className={styles.featureTitle}>{f.q}</h3>
             <p className={styles.featureText}>{f.a}</p>
+            {f.plus && <PlusTag />}
             {f.wallet && <WalletSticker className={styles.walletSticker} />}
           </div>
         ))}

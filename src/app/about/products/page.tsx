@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Todo lo que necesitas para tu boda | I attend",
     description: "Invitación digital, gestión de invitados, mesas, pases, envíos por WhatsApp y Lia, tu asistente de IA. Todo en un solo lugar.",
-    url: "https://iattend.site/about/products",
+    url: "https://www.iattend.mx/about/products",
     siteName: "I attend",
     images: [{ url: "https://jblcqcxckefmydvtrxbi.supabase.co/storage/v1/object/public/land_page/meta.jpg", width: 1200, height: 630, alt: "I attend – Herramientas para tu boda" }],
     locale: "es_MX",

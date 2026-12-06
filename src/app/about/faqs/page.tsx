@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     title: "Preguntas Frecuentes sobre Invitaciones Digitales | I attend",
     description:
       "Resuelve todas tus dudas sobre invitaciones digitales, gestión de invitados y envíos por WhatsApp con I attend.",
-    url: "https://iattend.site/about/faqs",
+    url: "https://www.iattend.mx/about/faqs",
     siteName: "I attend",
     images: [
       {

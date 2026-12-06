@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iattend.site/sitemap.xml
+Sitemap: https://www.iattend.mx/sitemap.xml

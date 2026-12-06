@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 
-const BASE_URL = "https://iattend.site";
+const BASE_URL = "https://www.iattend.mx";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

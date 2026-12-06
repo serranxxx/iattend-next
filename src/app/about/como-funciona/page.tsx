@@ -16,7 +16,7 @@ export default function WorkflowPage() {
             "@type": "Brand",
             "name": "I attend"
         },
-        "url": "https://iattend.site/about/como-funciona",
+        "url": "https://www.iattend.mx/about/como-funciona",
         "audience": {
             "@type": "Audience",
             "audienceType": "Personas que organizan bodas y eventos sociales"
@@ -33,7 +33,7 @@ export default function WorkflowPage() {
             "@type": "Offer",
             "priceCurrency": "MXN",
             "availability": "https://schema.org/InStock",
-            "url": "https://iattend.mx/precios"
+            "url": "https://www.iattend.mx/about/pricing"
         }
     };
 
@@ -67,11 +67,11 @@ export default function WorkflowPage() {
                     property="og:description"
                     content="Organiza tu evento sin estrés con un flujo claro y sencillo. I attend te guía paso a paso desde el primer invitado hasta el gran día."
                 />
-                <meta property="og:url" content="https://iattend.site/about/como-funciona" />
+                <meta property="og:url" content="https://www.iattend.mx/about/como-funciona" />
                 <meta property="og:site_name" content="I attend" />
                 <meta
                     property="og:image"
-                    content="https://iattend.site/about/como-funciona.jpg"
+                    content="https://www.iattend.mx/about/como-funciona.jpg"
                 />
                 <meta property="og:locale" content="es_MX" />
 
@@ -87,7 +87,7 @@ export default function WorkflowPage() {
                 />
                 <meta
                     name="twitter:image"
-                    content="https://iattend.site/about/como-funciona.jpg"
+                    content="https://www.iattend.mx/about/como-funciona.jpg"
                 />
 
                 {/* Schema.org */}

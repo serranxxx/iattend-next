@@ -93,7 +93,7 @@ const plan_pro = [
     icon: LuTicket,
   },
   {
-    text: "3 Side events",
+    text: "2 Side events",
     icon: LuPartyPopper,
   },
 ];

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "Opiniones y Reseñas de I attend | Invitaciones Digitales",
     description:
       "Conoce las experiencias reales de quienes han organizado sus bodas y eventos con I attend.",
-    url: "https://iattend.site/about/opiniones",
+    url: "https://www.iattend.mx/about/opiniones",
     siteName: "I attend",
     images: [
       {

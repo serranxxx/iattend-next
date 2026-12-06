@@ -28,7 +28,7 @@ const OG_IMAGE = "https://www.iattend.mx/pops/og-pops.jpg";
 export const metadata: Metadata = {
   title: "Pops — invitaciones digitales para lo que surja | I attend",
   description:
-    "Send a Pop: una invitación digital en minutos para la cena del viernes, la junta de ventas o la posada. Confirmación en un toque, envío por WhatsApp y pase de Apple Wallet. Todo en un solo link.",
+    "Send a Pop: una invitación digital en minutos para la cena del viernes, la junta de ventas o la posada. Confirmación en un toque, envío por WhatsApp y, con Pops+, pase de Apple Wallet. Todo en un solo link.",
   keywords: [
     "pops",
     "invitación digital rápida",
