@@ -196,6 +196,11 @@ export const PhoneEditor = ({ className, animGroup }: { className?: string; anim
 /** Capa de papel sobre la textura base: cuaderno, cuadrícula, punteado, post-it… */
 export const paperClass = (kind: PaperKind) => styles[`paper_${kind}`];
 
+/** Etiqueta de las funciones que solo trae Pops+ (formulario y Wallet). */
+export const PlusTag = ({ className }: { className?: string }) => (
+  <span data-anim="pop" className={cx(styles.plusTag, className)}>solo Pops+</span>
+);
+
 /** Badge de Apple Wallet pegado como sticker: contorno blanco y cinta rasgada. */
 export const WalletSticker = ({ className }: { className?: string }) => (
   <span data-anim="pop" data-hover="wiggle" className={cx(styles.walletSticker, className)}>

@@ -23,12 +23,12 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "I attend" }],
   creator: "I attend",
-  metadataBase: new URL("https://iattend.site"),
+  metadataBase: new URL("https://www.iattend.mx"),
   openGraph: {
     title: "I attend | Tu evento, bajo control",
     description:
       "Tu invitación, tus invitados y sus confirmaciones, en un solo lugar. Empieza hoy y ten todo listo en menos de una tarde.",
-    url: "https://iattend.site",
+    url: "https://www.iattend.mx",
     siteName: "I attend",
     images: [
       {

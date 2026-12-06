@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         title: "Pases Digitales para Bodas | Apple Wallet | I attend",
         description:
             "Cada invitado confirmado recibe su pase digital personalizado con mesa asignada, compatible con Apple Wallet. Sin papel, sin filas, sin errores.",
-        url: "https://iattend.site/about/pases-digitales",
+        url: "https://www.iattend.mx/about/pases-digitales",
         siteName: "I attend",
         images: [
             {
@@ -59,12 +59,12 @@ export default function DigitalPassesPage() {
             "@type": "Brand",
             name: "I attend",
         },
-        url: "https://iattend.site/about/pases-digitales",
+        url: "https://www.iattend.mx/about/pases-digitales",
         offers: {
             "@type": "Offer",
             priceCurrency: "MXN",
             availability: "https://schema.org/InStock",
-            url: "https://iattend.mx/precios",
+            url: "https://www.iattend.mx/about/pricing",
         },
         audience: {
             "@type": "Audience",

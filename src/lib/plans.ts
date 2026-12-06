@@ -151,8 +151,8 @@ export const FALLBACK_PLANS: Plan[] = [
       { title: "2 Side Events adicionales", note: "porque tu boda son muchos momentos — la cena, el brunch, el civil, todo desde el mismo lugar." },
       { title: "Pases digitales + Apple Wallet", note: "para que nadie busque listas impresas el día del evento ni haga filas en la entrada." },
     ],
-    credits_included: 300,
-    side_events_included: 3,
+    credits_included: 200,
+    side_events_included: 2,
     can_buy_side_events: true,
     features: [
       { group: "invitation", icon: "invitation", es: "Portada de invitación", en: "Invitation cover" },

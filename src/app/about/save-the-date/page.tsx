@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "Tu Save the Date, gratis | I attend",
     description:
       "Diséñalo en minutos, compártelo con un link y mira las reacciones de tus invitados llegar en tiempo real.",
-    url: "https://iattend.site/about/save-the-date",
+    url: "https://www.iattend.mx/about/save-the-date",
     siteName: "I attend",
     images: [
       {

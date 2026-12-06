@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         title: "Side Events para Bodas y Eventos | I attend",
         description:
             "Crea y gestiona eventos paralelos a tu boda: cena de bienvenida, civil, brunch y más. Cada Side Event tiene sus propios invitados, confirmaciones y pases digitales.",
-        url: "https://iattend.site/about/side-events",
+        url: "https://www.iattend.mx/about/side-events",
         siteName: "I attend",
         images: [
             {
@@ -74,12 +74,12 @@ export default async function SideEventsPage() {
             "@type": "Brand",
             name: "I attend",
         },
-        url: "https://iattend.site/about/side-events",
+        url: "https://www.iattend.mx/about/side-events",
         offers: {
             "@type": "Offer",
             priceCurrency: "MXN",
             availability: "https://schema.org/InStock",
-            url: "https://iattend.mx/precios",
+            url: "https://www.iattend.mx/about/pricing",
         },
         featureList: [
             "Eventos paralelos con nombre, fecha, horario y ubicación",

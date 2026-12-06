@@ -72,6 +72,8 @@ export type Feature = {
   sticker?: "explosion" | "globo";
   tape?: boolean;
   wallet?: boolean;
+  /** Solo con Pops+ (formulario y Wallet): la tarjeta lleva la etiqueta "solo Pops+". */
+  plus?: boolean;
 };
 
 export const FEATURES: Feature[] = [
@@ -82,8 +84,8 @@ export const FEATURES: Feature[] = [
   { n: "05", q: "Llegamos a las 8, ¿no? (comenzaba a las 6)", a: "Nadie se pierde lo importante.", tone: "limeAlt", paper: "postit" },
   { n: "06", q: "Pásame la ubi porfa", a: "Ya la tienen. Y saben si llevar suéter.", tone: "sky", paper: "grid" },
   { n: "07", q: "Es que no conozco a nadie, no sé si ir…", a: "Ven quién va y llegan ya platicando.", tone: "gray", paper: "lined", pinkNumber: true, sticker: "globo" },
-  { n: "08", q: "¿Pollo o res? ¿Alguna alergia?", a: "Pregúntale a todos, sin perseguir a nadie.", tone: "pink", paper: "dotsPink" },
-  { n: "09", q: "¿Me reenvías la invitación? Ya no la encuentro", a: "Guardada en su iPhone, a un toque.", tone: "dark", paper: "plain", wallet: true },
+  { n: "08", q: "¿Pollo o res? ¿Alguna alergia?", a: "Pregúntale a todos, sin perseguir a nadie.", tone: "pink", paper: "dotsPink", plus: true },
+  { n: "09", q: "¿Me reenvías la invitación? Ya no la encuentro", a: "Guardada en su iPhone, a un toque.", tone: "dark", paper: "plain", wallet: true, plus: true },
 ];
 
 // Precios: cuaderno abierto con Gratis (izquierda) y Pops+ (derecha).

@@ -16,7 +16,7 @@ export default function WhatsAppDeliveryPage() {
             "@type": "Brand",
             "name": "I attend"
         },
-        "url": "https://iattend.site/about/cliente-ideal",
+        "url": "https://www.iattend.mx/about/cliente-ideal",
         "audience": [
             {
                 "@type": "Audience",
@@ -35,7 +35,7 @@ export default function WhatsAppDeliveryPage() {
             "@type": "Offer",
             "priceCurrency": "MXN",
             "availability": "https://schema.org/InStock",
-            "url": "https://iattend.mx/precios"
+            "url": "https://www.iattend.mx/about/pricing"
         },
         "featureList": [
             "Gestión de invitados",
@@ -83,12 +83,12 @@ export default function WhatsAppDeliveryPage() {
                 />
                 <meta
                     property="og:url"
-                    content="https://iattend.site/about/cliente-ideal"
+                    content="https://www.iattend.mx/about/cliente-ideal"
                 />
                 <meta property="og:site_name" content="I attend" />
                 <meta
                     property="og:image"
-                    content="https://iattend.site/about/cliente-ideal.jpg"
+                    content="https://www.iattend.mx/about/cliente-ideal.jpg"
                 />
                 <meta property="og:locale" content="es_MX" />
 
@@ -104,7 +104,7 @@ export default function WhatsAppDeliveryPage() {
                 />
                 <meta
                     name="twitter:image"
-                    content="https://iattend.site/about/cliente-ideal.jpg"
+                    content="https://www.iattend.mx/about/cliente-ideal.jpg"
                 />
 
                 {/* Schema.org */}

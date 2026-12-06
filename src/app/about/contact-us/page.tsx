@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Habla con nosotros | I attend",
     description: "¿Tienes dudas o quieres una demo? Escríbenos por WhatsApp, email o redes sociales. Estamos aquí para ayudarte.",
-    url: "https://iattend.site/about/contact-us",
+    url: "https://www.iattend.mx/about/contact-us",
     siteName: "I attend",
     images: [{ url: "https://jblcqcxckefmydvtrxbi.supabase.co/storage/v1/object/public/land_page/meta.jpg", width: 1200, height: 630, alt: "I attend – Habla con nosotros" }],
     locale: "es_MX",

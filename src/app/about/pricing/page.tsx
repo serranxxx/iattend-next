@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Planes y Precios | I attend",
     description: "Plan Pro o Lite — elige el que va con tu boda. Invitación digital, invitados, mesas, pases y envíos automáticos. Sin sorpresas.",
-    url: "https://iattend.site/about/pricing",
+    url: "https://www.iattend.mx/about/pricing",
     siteName: "I attend",
     images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "I attend – Planes y Precios: hecho para tu momento" }],
     locale: "es_MX",

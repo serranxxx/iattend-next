@@ -682,6 +682,24 @@
     box-shadow: -2px -2px 4px rgba(0, 0, 0, .12);
 }
 
+/* Etiqueta "solo Pops+": esquina superior derecha de la tarjeta */
+.plusTag {
+    position: absolute;
+    right: 14px;
+    top: -12px;
+    z-index: 2;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background-color: var(--pops-lime);
+    color: var(--pops-ink);
+    font-family: var(--font-patrick), cursive;
+    font-size: 16px;
+    line-height: 1.2;
+    white-space: nowrap;
+    transform: rotate(3deg);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .25);
+}
+
 /* Sticker de Apple Wallet: se sale de la esquina de la tarjeta */
 .walletSticker {
     position: absolute;

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         title: "Gestión de Invitados para Boda | RSVP Digital | I attend",
         description:
             "Todo el control de tus invitados en un solo lugar: lista, envíos automáticos por WhatsApp, confirmaciones en tiempo real y pases digitales.",
-        url: "https://iattend.site/about/guest-management",
+        url: "https://www.iattend.mx/about/guest-management",
         siteName: "I attend",
         images: [
             {
@@ -59,12 +59,12 @@ export default function GuestManagementPage() {
             "@type": "Brand",
             name: "I attend",
         },
-        url: "https://iattend.site/about/guest-management",
+        url: "https://www.iattend.mx/about/guest-management",
         offers: {
             "@type": "Offer",
             priceCurrency: "MXN",
             availability: "https://schema.org/InStock",
-            url: "https://iattend.mx/precios",
+            url: "https://www.iattend.mx/about/pricing",
         },
         audience: {
             "@type": "Audience",

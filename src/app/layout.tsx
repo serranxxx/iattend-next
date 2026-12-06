@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     "mapa de mesas",
     "envíos por WhatsApp",
   ],
-  metadataBase: new URL("https://iattend.site"),
+  metadataBase: new URL("https://www.iattend.mx"),
   authors: [{ name: "I attend" }],
   creator: "I attend",
   icons: {

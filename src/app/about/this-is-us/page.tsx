@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "La historia detrás de I attend",
     description: "Nacimos de ver cómo algo tan especial como una boda se convertía en una carga. I attend existe para que tú disfrutes el proceso.",
-    url: "https://iattend.site/about/this-is-us",
+    url: "https://www.iattend.mx/about/this-is-us",
     siteName: "I attend",
     images: [{ url: "https://jblcqcxckefmydvtrxbi.supabase.co/storage/v1/object/public/land_page/meta.jpg", width: 1200, height: 630, alt: "I attend – Nuestra historia" }],
     locale: "es_MX",

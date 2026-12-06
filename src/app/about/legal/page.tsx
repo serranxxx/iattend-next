@@ -16,12 +16,12 @@ export default function TableOrganizationPage() {
             "@type": "Brand",
             "name": "I attend"
         },
-        "url": "https://iattend.site/about/features/mapa-de-mesas",
+        "url": "https://www.iattend.mx/about/legal",
         "offers": {
             "@type": "Offer",
             "priceCurrency": "MXN",
             "availability": "https://schema.org/InStock",
-            "url": "https://iattend.mx/precios"
+            "url": "https://www.iattend.mx/about/pricing"
         },
         "audience": {
             "@type": "Audience",
@@ -71,12 +71,12 @@ export default function TableOrganizationPage() {
                 />
                 <meta
                     property="og:url"
-                    content="https://iattend.site/about/features/mapa-de-mesas"
+                    content="https://www.iattend.mx/about/legal"
                 />
                 <meta property="og:site_name" content="I attend" />
                 <meta
                     property="og:image"
-                    content="https://iattend.site/about/features/mapa-de-mesas.jpg"
+                    content="https://www.iattend.mx/about/legal.jpg"
                 />
                 <meta property="og:locale" content="es_MX" />
 
@@ -92,7 +92,7 @@ export default function TableOrganizationPage() {
                 />
                 <meta
                     name="twitter:image"
-                    content="https://iattend.site/about/features/mapa-de-mesas.jpg"
+                    content="https://www.iattend.mx/about/legal.jpg"
                 />
 
                 {/* Schema.org */}

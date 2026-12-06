@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         title: "Invitación Digital para Boda | Qué incluye | I attend",
         description:
             "Todo lo que incluye una invitación digital de I attend: cuenta regresiva, itinerario, dress code, mesa de regalos y más. Totalmente personalizable.",
-        url: "https://iattend.site/about/invitacion-digital",
+        url: "https://www.iattend.mx/about/invitacion-digital",
         siteName: "I attend",
         images: [
             {
@@ -57,13 +57,13 @@ export default function Page() {
             "name": "I attend"
         },
         "category": "Digital Invitations",
-        "url": "https://iattend.site/about/invitacion-digital",
+        "url": "https://www.iattend.mx/about/invitacion-digital",
         "image": "https://jblcqcxckefmydvtrxbi.supabase.co/storage/v1/object/public/land_page/meta.jpg",
         "offers": {
             "@type": "Offer",
             "priceCurrency": "MXN",
             "availability": "https://schema.org/InStock",
-            "url": "https://iattend.mx/precios"
+            "url": "https://www.iattend.mx/about/pricing"
         },
         "audience": {
             "@type": "Audience",

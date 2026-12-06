@@ -16,12 +16,12 @@ export default function GuestManagementPage() {
             "@type": "Brand",
             "name": "I attend"
         },
-        "url": "https://iattend.site/about/features/privacidad",
+        "url": "https://www.iattend.mx/about/privacidad",
         "offers": {
             "@type": "Offer",
             "priceCurrency": "MXN",
             "availability": "https://schema.org/InStock",
-            "url": "https://iattend.mx/precios"
+            "url": "https://www.iattend.mx/about/pricing"
         },
         "audience": {
             "@type": "Audience",
@@ -68,11 +68,11 @@ export default function GuestManagementPage() {
                     property="og:description"
                     content="Invitaciones públicas o privadas con control de acceso, claves únicas y experiencia personalizada para cada invitado."
                 />
-                <meta property="og:url" content="https://iattend.site/about/features/privacidad" />
+                <meta property="og:url" content="https://www.iattend.mx/about/privacidad" />
                 <meta property="og:site_name" content="I attend" />
                 <meta
                     property="og:image"
-                    content="https://iattend.site/about/features/privacidad.jpg"
+                    content="https://www.iattend.mx/about/privacidad.jpg"
                 />
                 <meta property="og:locale" content="es_MX" />
 
@@ -88,7 +88,7 @@ export default function GuestManagementPage() {
                 />
                 <meta
                     name="twitter:image"
-                    content="https://iattend.site/about/features/privacidad.jpg"
+                    content="https://www.iattend.mx/about/privacidad.jpg"
                 />
 
                 {/* Schema.org */}
