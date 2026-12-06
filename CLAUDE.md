@@ -1,7 +1,7 @@
 # CLAUDE.md — iattend-next
 
 ## Qué es este repo
-Sitio de marketing público de **I attend** (invitaciones digitales y gestión de invitados para bodas y eventos), publicado en `iattend.site`. No es la app de invitados ni el dashboard: es la landing/venta — home, `/about/*` (features, precios, FAQs, casos de uso), formulario de colaboradores y captura de leads — que dirige al usuario hacia la app real (login, dashboard, ver invitación) a través de otros dominios.
+Sitio de marketing público de **I attend** (invitaciones digitales y gestión de invitados para bodas y eventos), publicado en `www.iattend.mx` (`iattend.site` es la app y `iattend.events` es donde se ven las invitaciones). No es la app de invitados ni el dashboard: es la landing/venta — home, `/about/*` (features, precios, FAQs, casos de uso), formulario de colaboradores y captura de leads — que dirige al usuario hacia la app real (login, dashboard, ver invitación) a través de otros dominios.
 
 ## Stack técnico
 - **Framework:** Next.js 15 (App Router), `next dev --turbopack` en desarrollo
@@ -10,10 +10,10 @@ Sitio de marketing público de **I attend** (invitaciones digitales y gestión d
 - **Librería de UI base:** Ant Design v6 (`antd`, vía `AntdProvider` + `@ant-design/nextjs-registry`), usado sobre todo para `Button`; iconos con `lucide-react` (aunque persisten imports sueltos de `react-icons` en componentes más antiguos — no seguir ese patrón en código nuevo)
 - **Otras dependencias clave:**
   - `@supabase/supabase-js` / `@supabase/ssr` — cliente de Supabase (browser, server con cookies, y server "público" sin sesión)
-  - `firebase` (auth/firestore/storage) — configurado en `src/lib/firebase`, con uso muy limitado hoy (revisar antes de asumir que está activo)
   - `deepl-node` — traducción de invitaciones vía DeepL, solo server-side (`import "server-only"`)
   - `motion` — animaciones (wrappers en `src/components/Motion`: `FadeIn`, `FadeLeft`, `FadeRight`, `FadeUp`, `FadeSides`, `AnimatedPath`)
   - `axios` — llamadas al backend de I attend (`src/services/customHook.ts`)
+  - Pops: solo existen Pops Free y Pops+ (ya no se venden Pops sueltos ni Buckets). Formulario y Apple Wallet son exclusivos de Pops+.
   - `canvas-confetti`, `add-to-calendar-button-react`, `@ag-grid-community/locale` — están en `package.json` pero **no se usan en `src`** (dependencias muertas, candidatas a limpieza)
 
 ## Cómo se conecta con el resto de I attend
@@ -55,9 +55,8 @@ src/
 ├── hooks/                         # useScreenWidth
 ├── lib/
 │   ├── supabase/                  # client.ts (browser), server.ts (SSR con cookies), public-server.ts (sin sesión)
-│   ├── firebase/                  # config de Firebase (uso limitado)
 │   └── translation/                # deepl.ts (motor de traducción), cache.ts (cache en Supabase)
-├── services/                      # customHook.ts (hooks de axios hacia clima e IATTEND_API), apiWeather.ts
+├── services/                      # customHook.ts (hook de axios hacia IATTEND_API)
 ├── styles/                        # globals.css (fuentes @font-face), main.css (variables + tipografía), modules.css, seo.css
 └── types/                         # app.ts, context.ts, db.ts, guests.ts (⚠️ ver gotchas), global.d.ts
 ```
@@ -122,7 +121,6 @@ No hay suite de tests configurada en este repo.
 - **`vercel.json` tiene un rewrite catch-all** (`"/(.*)" → "/"`) además de los redirects explícitos. Cualquier ruta no contemplada en Next ni en los redirects listados cae silenciosamente en la home en vez de dar 404 — tenerlo en cuenta al depurar enlaces rotos.
 - **`src/types/guests.ts`, `src/context/AppContext` (login/user/tema/idioma) y `src/lib/translation/*`** parecen pensados para una app de gestión de invitados/invitaciones (login de usuario, tablas, traducción de invitaciones) que no corresponde al alcance actual de este repo (landing pública). Es probable que sean restos compartidos de otro repo (`iattend-events` o el dashboard) — no asumir que están conectados a un flujo real sin verificar antes de extenderlos.
 - **Dependencias sin uso detectado en `src`**: `canvas-confetti`, `add-to-calendar-button-react`, `@ag-grid-community/locale`, `@types/aos` (sin `aos` como dependencia real). Confirmar antes de usarlas o de asumir que ya resuelven algo.
-- **`firebase`** está configurado (`src/lib/firebase/firebase.ts`) con muy poco consumo real en el código — no asumir que la autenticación o storage de Firebase están activos en este repo sin verificarlo primero.
 - **CSS y componentes de UI están gobernados por la skill `canplast-css-conventions`** (variables de `main.css`, tipografía en clases globales, CSS Modules por archivo, componentes de `antd`, iconos solo de `lucide-react`) — aplica al escribir o tocar cualquier página/componente de este repo.
 
 ## Pendientes / deuda técnica conocida
